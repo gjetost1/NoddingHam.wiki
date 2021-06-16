@@ -26,7 +26,7 @@ Users
     * I can log out of my account and be redirected to a page displaying recent Team11 articles.
       *So that I can easily log out to keep my information secure.
 
-DASHBOARD
-PORTFOLIO
-WATCHLIST
-INDIVIDUAL STOCK
+*DASHBOARD
+*PORTFOLIO
+*WATCHLIST
+*INDIVIDUAL STOCK
