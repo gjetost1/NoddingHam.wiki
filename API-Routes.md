@@ -1,5 +1,5 @@
 API Routes go here.
-https://polygon.io/stocks
 
+quandl
 
-yahoo finance API
+(finnhub if problems)
