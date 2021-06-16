@@ -1,6 +1,6 @@
 # Dashboard 
-  # Big cool-looking chart 
-    # Customizable trend summary and selectable data.
+  * Big cool-looking chart 
+    * Customizable trend summary and selectable data.
 
 # Portfolio
   ## Portfolio can contain owned and favorite stocks.
