@@ -1,8 +1,11 @@
 Feature List goes here.
 
-# Realtime API requests for our financial data payloads.
+
 
 # Dashboard + Portfolio
 # Asset/Stock Detail
 # Watchlist
+  # Realtime API requests for our financial data payloads.
 # Asset/Stock Search
+
+data visualization https://nivo.rocks/#/
