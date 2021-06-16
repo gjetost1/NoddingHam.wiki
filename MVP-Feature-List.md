@@ -1,8 +1,8 @@
-Feature List goes here.
+# Dashboard 
+  # Big cool-looking chart 
+    # Customizable trend summary and selectable data.
 
-
-
-# Dashboard + Portfolio
+# Portfolio
   ## Portfolio can contain owned and favorite stocks.
     ### Owned and favorited stocks are related to specific users.
 
