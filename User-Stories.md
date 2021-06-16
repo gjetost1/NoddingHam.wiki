@@ -27,6 +27,10 @@ Users
       *So that I can easily log out to keep my information secure.
 
 * DASHBOARD
+  * When a user (auth or unauth) enters website, directed to DASHBOARD. Dashboard includes a full-page chart graphic which has the top 50 securities by market cap. 
+  *
 * PORTFOLIO
+  * When an auth user logs in, they redirect portfolio.
+  * Portofoli lists owned stock graphic in similar style as Dashboard
 * WATCHLIST
 * INDIVIDUAL STOCK
