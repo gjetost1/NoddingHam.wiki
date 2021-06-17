@@ -16,3 +16,10 @@ Does it implement the technical features
 
 ### Flight / Weather Data APP
 
+Color Palette:
+#000000 - background black
+#1d2124 - background secondary gray
+#ffffea - text primary white
+#00c705 - text secondary green
+#d35721 - text secondary red/orange
+
