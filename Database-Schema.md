@@ -16,11 +16,13 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
+| typeId        | integer   | not null, foreign key |
 | userId        | integer   | not null, foreign key |
 | securityId    | integer   | not null, foreign key |
 
-* `usersId` references `users` table
-* `securitiesId` references `securities` table
+* `typeId` references `types` table
+* `userId` references `users` table
+* `securityId` references `securities` table
 
 
 ## `securities`
@@ -32,3 +34,15 @@
 | type          | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
+
+
+## `types`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| type          | dateonly  | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
+
+*types are 'portfolio' and 'watchlist'
