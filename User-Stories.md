@@ -27,10 +27,10 @@ Users
       *So that I can easily log out to keep my information secure.
 
 * DASHBOARD
-  * When a user (auth or unauth) enters website, directed to DASHBOARD. Dashboard includes a full-page chart graphic which has the top 50 securities by market cap. 
-  *
+  * When I enter the website I am redirected to DASHBOARD. The Dashboard includes a full-page chart graphic that has the top 50 securities by market cap. 
+  * I will also be able to access the navbar from the dashboard where I can search for a specific stock. 
 * PORTFOLIO
-  * When an auth user logs in, they redirect portfolio.
-  * Portofoli lists owned stock graphic in similar style as Dashboard
+  * When I log in I will be redirected to my portfolio. 
+  * When I am on my portfolio page I will have similar functionality as the dashboard. However, the charts and graphs will pull data from my watchlist. 
 * WATCHLIST
-* INDIVIDUAL STOCK
+  * When I log in and am redirected to my portfolio I will be able to see my watchlist. The watchlist will include the ticker of my securities along with the current price. I will be able to click on specific security it will take me to the detail page. 
