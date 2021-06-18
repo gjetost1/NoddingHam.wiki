@@ -9,3 +9,13 @@
 
 # Individual Stock
 ![indstock](https://user-images.githubusercontent.com/73906585/122598375-5e104980-d032-11eb-9f34-d66067c70f87.png)
+
+Color Palette:
+* #0A0B0C - background black
+* #ffffea - card title primary white
+* #1d2124 - card background secondary gray
+* #DC45CE - page title primary pink
+* #00c705 - graph secondary green
+* #d35721 - graph secondary red/orange
+
+![pal](https://user-images.githubusercontent.com/73906585/122599226-9f552900-d033-11eb-9cae-2743941c8c34.png)
