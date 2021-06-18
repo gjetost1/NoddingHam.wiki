@@ -15,7 +15,6 @@
 ```
 import alpaca_trade_api as tradeapi
 alpaca = tradeapi.REST(key_id=xxx,secret_key=yyy)
-
 ```
 ### Get Last Trade
 
