@@ -19,11 +19,11 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| typeId        | integer   | not null, foreign key |
+| type          | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | securityId    | integer   | not null, foreign key |
 
-* `typeId` references `types` table
+* `type` value can be "portfolio" or "watchlist"
 * `userId` references `users` table
 * `securityId` references `securities` table
 
@@ -33,19 +33,8 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| ticker        | dateonly  | not null              |
+| ticker        | string    | not null              |
 | type          | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
-
-## `types`
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| type          | dateonly  | not null              |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
-
-*types are 'portfolio' and 'watchlist'
