@@ -8,7 +8,7 @@
 * POST `portfolio/<int:userId>/<ticker>`
 * DELETE `portfolio/<int:userId>/<ticker>`
 
-# Watchlist
+## Watchlist
 * GET `watchlist/<int:userId>`
 * PATCH `watchlist/<int:userId>/<ticker>`
 * POST `watchlist/<int:userId>/<ticker>`
