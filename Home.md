@@ -1,24 +1,11 @@
-Welcome to the NoddingHam wiki!
+Welcome to the NoddingHam wiki! A Robinhood clone with a 'lil extra.
 
 ![NoddingHam](https://user-images.githubusercontent.com/73906585/122583382-c5bc9980-d01e-11eb-931e-6ece3819c539.png)
 
 
-
-Are we interested
-Does it look good
-Does it implement the technical features
-
-### Robinhood (ETF Tracker)
-
-* data visualization https://nivo.rocks/#/
-* yahoo finance API 
-* web sockets? 
-
-### Beer App (Untap)
-
-### Map My Run App // weather
-
-### Flight / Weather Data APP
+* Are we interested?
+* Does it look good?
+* Does it implement the technical features we need?
 
 Color Palette:
 * #000000 - background black
