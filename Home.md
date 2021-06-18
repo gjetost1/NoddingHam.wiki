@@ -1,4 +1,7 @@
-Welcome to the Team11 wiki!
+Welcome to the NoddingHam wiki!
+
+![NoddingHamClean](https://user-images.githubusercontent.com/73906585/122581457-af154300-d01c-11eb-911c-35e2021aa71e.png)
+
 
 Are we interested
 Does it look good
