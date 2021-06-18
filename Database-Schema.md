@@ -34,7 +34,7 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | ticker        | string    | not null              |
-| type          | integer   | not null, foreign key |
+| type          | string    | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated_at    | datetime  | not null              |
 
