@@ -19,11 +19,11 @@
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
-| type          | string    | not null              |
+| relation      | string    | not null              |
 | userId        | integer   | not null, foreign key |
 | securityId    | integer   | not null, foreign key |
 
-* `type` value can be "portfolio" or "watchlist"
+* `relation` value can be "portfolio" or "watchlist"
 * `userId` references `users` table
 * `securityId` references `securities` table
 
