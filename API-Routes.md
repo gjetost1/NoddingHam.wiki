@@ -1,6 +1,6 @@
 ## Securities
 * GET `securities`
-* *GET `securities/<ticker>`
+* GET `securities/<ticker>`
 
 ## Portfolio
 * GET `portfolio/<int:userId>`
