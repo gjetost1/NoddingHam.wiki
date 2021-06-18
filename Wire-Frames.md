@@ -9,7 +9,8 @@
 
 # Individual Stock
 ![indstock](https://user-images.githubusercontent.com/73906585/122598375-5e104980-d032-11eb-9f34-d66067c70f87.png)
-
+Font:
+* Reglisse : https://www.dafont.com/reglisse.font
 Color Palette:
 * #0A0B0C - background black
 * #ffffea - card title primary white
