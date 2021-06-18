@@ -1,6 +1,6 @@
 Welcome to the NoddingHam wiki!
 
-![NoddingHamCleaner](https://user-images.githubusercontent.com/73906585/122582044-4e3a3a80-d01d-11eb-90a9-e3d0cc3160d0.png)
+![NoddingHam](https://user-images.githubusercontent.com/73906585/122583382-c5bc9980-d01e-11eb-931e-6ece3819c539.png)
 
 
 
