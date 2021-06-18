@@ -6,3 +6,6 @@
 
 # Watchlist
 ![Watchlist](https://user-images.githubusercontent.com/73906585/122597943-bbf06180-d031-11eb-9e43-042e7ef71c64.png)
+
+# Individual Stock
+![indstock](https://user-images.githubusercontent.com/73906585/122598375-5e104980-d032-11eb-9f34-d66067c70f87.png)
