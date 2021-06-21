@@ -1,5 +1,5 @@
 ## Dashboard
-* GET `/dashboard`
+* GET `/api/dashboard`
 
 ## Securities
 * GET `/securities/<ticker>`
