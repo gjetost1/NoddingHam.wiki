@@ -1,20 +1,17 @@
 ## Dashboard
 * GET `/api/dashboard`
 
-## Securities
+## Individual Securities
 * GET `/api/securities/<ticker>`
 
 ## Portfolio
-* GET `/api/portfolio/<int:userId>`
-* PATCH `/api/portfolio/<int:userId>/<ticker>`
-* POST `/api/portfolio/<int:userId>/<ticker>`
-* DELETE `/api/portfolio/<int:userId>/<ticker>`
+* GET `/api/users/<int:userId>/portfolio`
+* PATCH `/api/users/<int:userId>/portfolio/<ticker>`
+* POST `/api/users/<int:userId>/portfolio/<ticker>`
+* DELETE `/api/users/<int:userId>/portfolio/<ticker>`
 
 ## Watchlist
-* GET `/api/watchlist/<int:userId>`
-* PATCH `/api/watchlist/<int:userId>/<ticker>`
-* POST `/api/watchlist/<int:userId>/<ticker>`
-* DELETE `/api/watchlist/<int:userId>/<ticker>`
-
-
-
+* GET `/api/users/<int:userId>/watchlist`
+* PATCH `/api/users/<int:userId>/watchlist/<ticker>`
+* POST `/api/users/<int:userId>/watchlist/<ticker>`
+* DELETE `/api/users/<int:userId>/watchlist/<ticker>`
