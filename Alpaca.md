@@ -10,6 +10,12 @@
 `pip3 install alpaca-trade-api`
 
 
+### Pipenv install and add as a project dependency 
+
+`pipenv install alpaca-trade-api`
+`pipenv lock -r > requirements.txt`
+
+
 ### Authentication: 
 
 ```
