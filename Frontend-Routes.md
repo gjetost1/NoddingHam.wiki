@@ -14,8 +14,8 @@
 * Render the leaderboard for one game
     * `/leaderboards/{game_name}`
 
-### For each game:
 
+# For each game:
 ## {game_name}
 * Render the game
     * `/{game_name}`
